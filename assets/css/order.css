@@ -1,0 +1,19 @@
+body {
+      background-color: #fdf5e6;
+    }
+    .card {
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .btn-darkyellow {
+      background-color: #b8860b;
+      color: white;
+      border: none;
+    }
+    .btn-darkyellow:hover {
+      background-color: #a67808;
+      color: #fff;
+    }

@@ -1,0 +1,193 @@
+*{
+ 
+   padding: 2px;
+   margin: 2px;
+
+}
+
+
+ul{
+
+     justify-content:space-between;
+     list-style-type: none;
+     display: flex;
+     font-weight: 200;
+     position: absolute;
+     right: 300px;
+     
+
+}
+
+li{
+
+  margin:10px;
+  top:10px;
+}
+
+.log{
+
+  justify-content: end;
+  display: flex;
+  position:static;
+  right:10px ;
+  padding: 10px;
+}
+
+.welcome_quote{
+
+    position: relative;  
+    text-align: center;
+}
+
+#wel{
+
+  font-size: 5rem;
+  padding: 0%;
+  margin: 0%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style:italic;
+  color: #fff;
+  text-align: center;
+  text-shadow: 
+    0 0 10px #ff9933,
+    0 0 20px #ff6600,
+    0 0 30px #ff3300;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+#wel_sub{
+
+  font-size: calc(0.9rem + 0.5vw);
+  margin-top: 10px;
+  font-style: italic;
+  color: rgb(255, 200, 50);
+  text-shadow: 2px 2px 6px rgba(255, 180, 0, 0.6); /
+}
+
+
+.orbtn{
+
+   background-color: #fbcb09; 
+    color: black;
+    font-size: large;   
+    border-radius: 5px;
+    padding: 5px;        
+    border: none;  
+  
+}
+
+.row_01{
+  height:auto;
+  width:auto;
+  display: flex;
+
+  
+  margin: 5px;
+  justify-content:space-around;
+}
+
+.card-img-top{
+
+  height:200px;
+  width:auto;
+}
+
+.mid{
+
+   justify-content:center;
+   display: flex;
+   position:relative;
+   gap: 20px;
+   
+
+}
+.card-img-mid{
+
+  border-radius: 50%;
+  background-color: bisque;
+  overflow: hidden;
+}
+
+.card-body{
+
+  text-align: center;
+  font-style: initial;
+}
+
+.customer-motto {
+  background: linear-gradient(135deg, #007bff, #00c6ff); /* Blue gradient */
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin: 40px auto;
+  max-width: auto;
+}
+
+.customer-motto h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+  letter-spacing: 1px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 2s ease-in-out;
+}
+
+
+.today{
+
+  border: 3px solid #ff9800; 
+  border-radius: 4px;       
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5); 
+
+}
+
+
+
+.footer {
+  background: #222;              /* dark restaurant vibe */
+  color: #f5f5f5;                /* light text */
+  text-align: center;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: rgb(255, 215, 0);        /* golden color */
+}
+
+.tagline {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  margin: 20px 0;
+}
+
+.footer-links a {
+  color: #f5f5f5;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: rgb(255, 215, 0);        /* hover golden */
+}
+
+.footer p {
+  font-size: 13px;
+  margin-top: 15px;
+  color: #aaa;
+}
+
+
+
+

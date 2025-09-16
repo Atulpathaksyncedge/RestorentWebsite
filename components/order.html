@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Page</title>
+    <link rel="stylesheet" href="/assets/css/order.css">
+
+    <script>
+  const paymentSelect = document.getElementById('paymentMethod');
+  const upiDiv = document.getElementById('upiInput');
+  const atmDiv = document.getElementById('atmInput');
+
+  paymentSelect.addEventListener('change', function() {
+    if (this.value === 'upi') {
+      upiDiv.classList.remove('d-none');
+      atmDiv.classList.add('d-none');
+    } else if (this.value === 'atm') {
+      atmDiv.classList.remove('d-none');
+      upiDiv.classList.add('d-none');
+    } else {
+      upiDiv.classList.add('d-none');
+      atmDiv.classList.add('d-none');
+    }
+  });
+</script>
+
+</head>
+<body>
+    
+     <div class="card">
+    <h3 class="mb-4 text-center">Book Your Order & Payment</h3>
+    
+    <form id="orderForm">
+      <!-- Customer Info -->
+      <div class="mb-3">
+        <label for="name" class="form-label">Full Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="food" class="form-label">Food Item</label>
+        <input type="text" class="form-control" id="food" placeholder="Enter dish name" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="quantity" class="form-label">Quantity</label>
+        <input type="number" class="form-control" id="quantity" placeholder="Enter quantity" min="1" required>
+      </div>
+
+      <!-- Payment Option -->
+      <h5 class="mt-4">Payment Details</h5>
+
+      <div class="mb-3">
+        <label class="form-label">Payment Method</label>
+        <select class="form-select" id="paymentMethod" required>
+          <option value="" disabled selected>Select Payment Method</option>
+          <option value="upi">UPI</option>
+          <option value="atm">ATM Card</option>
+        </select>
+      </div>
+
+      <!-- UPI Payment -->
+      <div id="upiPayment" style="display:none;">
+        <div class="mb-3">
+          <label for="upiId" class="form-label">UPI ID</label>
+          <input type="text" class="form-control" id="upiId" placeholder="example@upi">
+        </div>
+        <div class="mb-3">
+          <label for="upiPin" class="form-label">UPI PIN</label>
+          <input type="password" class="form-control" id="upiPin" placeholder="Enter UPI PIN">
+        </div>
+      </div>
+
+      <!-- ATM Payment -->
+      <div id="atmPayment" style="display:none;">
+        <div class="mb-3">
+          <label for="cardNumber" class="form-label">Card Number</label>
+          <input type="text" class="form-control" id="cardNumber" placeholder="Enter card number">
+        </div>
+        <div class="mb-3">
+          <label for="atmPin" class="form-label">ATM PIN</label>
+          <input type="password" class="form-control" id="atmPin" placeholder="Enter ATM PIN">
+        </div>
+      </div>
+
+      <div class="mb-3 d-none" id="upiInput">
+  <label class="form-label">Enter UPI ID</label>
+  <input type="text" class="form-control" placeholder="example@upi">
+</div>
+
+<!-- ATM Input (hidden by default) -->
+<div class="mb-3 d-none" id="atmInput">
+  <label class="form-label">Enter ATM Card Number</label>
+  <input type="text" class="form-control" placeholder="XXXX-XXXX-XXXX-XXXX">
+</div>
+
+
+      <button type="submit" class="btn btn-darkyellow w-100 mt-3">Place Order</button>
+    </form>
+    
+    <div id="confirmation" class="alert alert-success mt-3" style="display:none;">
+      Your order has been placed successfully!
+    </div>
+  </div>
+
+</body>
+</html>

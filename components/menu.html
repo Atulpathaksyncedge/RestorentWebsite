@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style rel="stylesheet" href="/assets/css/menu.css"></style>
+    <script src="/assets/js/search.js"></script>
+</head>
+<body>
+    
+     <div class="image-container">
+
+  <img src="/assets/images/men.jpg" height="280" width="100%" style="border-radius: 45px;">
+  
+  <div style="
+    position: absolute;
+    top: 20%; 
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    color: #FFD700; 
+    font-size: 3rem; 
+    font-weight: bold; 
+    background-color: red; 
+    border: 3px solid black;
+    padding: 10px 20px;
+    border-radius: 8px;
+  ">
+    Welcome, To SpiceHub
+  </div>
+  
+  <div style="
+    position: absolute;
+    top: 25%; 
+    left: 49%; 
+    font-size: large;
+    margin: 1rem;
+    transform: translate(-50%, -50%);
+    color: rgb(54, 247, 6);   
+    font-weight: bold;    
+  ">
+    <p>“Where every bite feels like a celebration.”</p>
+  </div>
+
+</div>
+
+
+     <div class="container my-3">
+
+  <!-- Dark line above search bar -->
+  <hr class="border border-dark border-2 opacity-100 mb-3">
+
+  <h2 class="text-primary fst-italic display-4">Welcome To Our Menu Page</h2>
+
+  <!-- Search form -->
+  <form class="d-flex" role="search">
+    <input class="form-control me-2 border-dark" 
+           type="search" 
+           placeholder="Search food..." 
+           aria-label="Search" 
+           id="searchInput">
+    <button class="btn btn-primary" 
+            type="button" 
+            id="searchBtn" 
+            onclick="searchMenu()">Find</button>
+  </form>
+
+</div>
+
+
+   <div class="container mt-4">
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card shadow-lg">
+        <img src="/assets/images/upm11.jpg" class="card-img-top" alt="Indian Delight">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold text-danger">Indian Delight</h5>
+          <p class="card-text">Authentic flavors of India served hot and fresh.</p>
+          <a href="/components/order.html" class="btn btn-warning">Order Now</a>
+        </div>
+      </div>
+    </div>
+     
+      <div class="col-md-4">
+      <div class="card shadow-lg">
+        <img src="/assets/images/upm12.jpg" class="card-img-top" height="234"  alt="Indian Delight">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold text-danger">Indian Delight</h5>
+          <p class="card-text">Authentic flavors of India served hot and fresh.</p>
+          <a href="/components/order.html" class="btn btn-warning">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-md-4">
+      <div class="card shadow-lg">
+        <img src="/assets/images/upm13.jpg" 
+              class="card-img-top" alt="Indian Delight">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold text-danger">Indian Delight</h5>
+          <p class="card-text">Authentic flavors of India served hot and fresh.</p>
+          <a href="/components/order.html" class="btn btn-warning">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Italian food cards     -->
+
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0">
+        <img src="/assets/images/upm21.jpg" class="card-img-top" height="240"  alt="Italian Pizza">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold text-danger">Italian Pizza</h5>
+          <p class="card-text">Freshly baked with mozzarella, basil & tomato sauce.</p>
+          
+          <!-- Rating Stars -->
+          <div class="mb-2 text-warning">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+          
+          <a href="/components/order.html" class="btn btn-success">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0">
+        <img src="/assets/images/upm22.jpg" class="card-img-top" height="240"  alt="Italian Pizza">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold text-danger">Italian Pizza</h5>
+          <p class="card-text">Freshly baked with mozzarella, basil & tomato sauce.</p>
+          
+          <!-- Rating Stars -->
+          <div class="mb-2 text-warning">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+          
+          <a href="/components/order.html" class="btn btn-success">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-lg border-0">
+        <img src="/assets/images/upm23.jpg" class="card-img-top" height="240"  alt="Italian Pizza">
+        <div class="card-body text-center">
+          <h5 class="card-title fw-bold text-danger">Italian Pizza</h5>
+          <p class="card-text">Freshly baked with mozzarella, basil & tomato sauce.</p>
+          
+          <!-- Rating Stars -->
+          <div class="mb-2 text-warning">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-half"></i>
+          </div>
+          
+          <a href="/components/order.html" class="btn btn-success">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+  <div class="container mt-5">
+  <div class="row text-center g-4">
+
+    <!-- Dessert 1 -->
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg p-3">
+        <img src="/assets/images/upm31.jpg" alt="Ice Cream" height="250" width="350"  class="circle-img mx-auto">
+        <div class="card-body">
+          <h5 class="fw-bold text-danger">Ice Cream Delight</h5>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+          <a href="/components/order.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg p-3">
+        <img src="/assets/images/upm32.jpg" alt="Ice Cream" height="250" width="350"  class="circle-img mx-auto">
+        <div class="card-body">
+          <h5 class="fw-bold text-danger">Indian Sweets</h5>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+          <a href="/components/order.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+     <div class="col-md-4">
+      <div class="card border-0 shadow-lg p-3">
+        <img src="/assets/images/upm33.jpg" alt="Ice Cream" height="250" width="350"  class="circle-img mx-auto">
+        <div class="card-body">
+          <h5 class="fw-bold text-danger">Desserts</h5>
+          <div class="text-warning mb-2">
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star-fill"></i>
+            <i class="bi bi-star"></i>
+          </div>
+          <a href="/components/order.html" class="btn btn-primary">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+
+    </div>
+    </div>
+
+
+
+
+  </div>
+</div>
+
+
+
+    <div class="container my-4">
+
+<h5 class="text-center fw-bold text-warning mb-4">Freshly prepared • Best taste guaranteed • Affordable price</h5>
+  <div class="row row-cols-1 row-cols-md-5 g-4">
+
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr1.jpg" class="card-img-top" alt="Food 1">
+        <div class="card-body text-center">
+          <h6 class="card-title">Paneer Butter Masala</h6>
+          <p class="mb-2">₹220</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr2.jpg" class="card-img-top" alt="Food 2">
+        <div class="card-body text-center">
+          <h6 class="card-title">Chicken Biryani</h6>
+          <p class="mb-2">₹280</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr3.jpg" class="card-img-top" alt="Food 3">
+        <div class="card-body text-center">
+          <h6 class="card-title">Veg Thali</h6>
+          <p class="mb-2">₹180</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr4.jpg" class="card-img-top" alt="Food 4">
+        <div class="card-body text-center">
+          <h6 class="card-title">Masala Dosa</h6>
+          <p class="mb-2">₹120</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr5.jpg" class="card-img-top" alt="Food 5">
+        <div class="card-body text-center">
+          <h6 class="card-title">Aloo Paratha</h6>
+          <p class="mb-2">₹90</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+   
+<h5 class="text-center fw-bold text-primary mb-4">Freshly prepared • Best taste guaranteed • Affordable price</h5>
+<div class="row row-cols-1 row-cols-md-5 g-5">
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr11.jpg" class="card-img-top" height="auto" width="auto" alt="Lassi">
+        <div class="card-body text-center">
+          <h6 class="card-title">Sweet Lassi</h6>
+          <p class="mb-2">₹60</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr12.jpg" class="card-img-top" alt="Masala Chai">
+        <div class="card-body text-center">
+          <h6 class="card-title">Masala Chai</h6>
+          <p class="mb-2">₹40</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr13.jpg" class="card-img-top" alt="Coca Cola">
+        <div class="card-body text-center">
+          <h6 class="card-title">Coca Cola</h6>
+          <p class="mb-2">₹50</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr14.jpg" class="card-img-top" alt="Cold Coffee">
+        <div class="card-body text-center">
+          <h6 class="card-title">Cold Coffee</h6>
+          <p class="mb-2">₹120</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col">
+      <div class="card h-100">
+        <img src="/assets/images/mr15.jpg" class="card-img-top" alt="Mojito">
+        <div class="card-body text-center">
+          <h6 class="card-title">Negroni Cocktail</h6>
+          <p class="mb-2">₹150</p>
+          <a href="/components/order.html" class="btn btn-primary btn-sm">Order</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+<div class="container my-5 bg-warning-subtle border border-danger rounded shadow p-4">
+
+  
+  <div id="south-menu">
+    <h2 class="fw-bold display-1 text-warning text-center text-decoration-underline">South Indian Delights</h2>
+    <div class="row g-3">
+
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="/assets/images/ms0.jpg" class="card-img-top" alt="Masala Dosa">
+          <div class="card-body">
+            <h5 class="card-title">Masala Dosa 
+              <span class="badge bg-success">Veg</span>
+            </h5>
+            <p class="card-text">Crispy dosa stuffed with spicy potato filling.</p>
+            <p class="fw-bold">INR Rs 120</p>
+            <a href="/components/order.html" class="btn btn-primary w-100">Order</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="/assets/images/ms1.jpg" class="card-img-top" alt="Chicken Chettinad">
+          <div class="card-body">
+            <h5 class="card-title">Chicken Chettinad 
+              <span class="badge bg-danger">Non-Veg</span>
+            </h5>
+            <p class="card-text">Spicy and flavorful chicken curry from Chettinad region.</p>
+            <p class="fw-bold">INR Rs 250</p>
+            <a href="/components/order.html" class="btn btn-primary w-100">Order</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="/assets/images/ms2.jpg" class="card-img-top" alt="Idli Sambhar">
+          <div class="card-body">
+            <h5 class="card-title">Idli Sambhar 
+              <span class="badge bg-success">Veg</span>
+            </h5>
+            <p class="card-text">Soft steamed idlis served with hot sambar and chutney.</p>
+            <p class="fw-bold">INR Rs 80</p>
+            <a href="/components/order.html" class="btn btn-primary w-100">Order</a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="/assets/images/ms3.jpg" class="card-img-top" alt="Paneer Dosa">
+          <div class="card-body">
+            <h5 class="card-title">Paneer Butter Masala Dosa 
+              <span class="badge bg-success">Veg</span>
+            </h5>
+            <p class="card-text">Dosa stuffed with creamy paneer butter masala.</p>
+            <p class="fw-bold">INR Rs 150</p>
+            <a href="/components/order.html" class="btn btn-primary w-100">Order</a>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="/assets/images/ms4.jpg" class="card-img-top" alt="Fish Curry">
+          <div class="card-body">
+            <h5 class="card-title">Fish Curry 
+              <span class="badge bg-danger">Non-Veg</span>
+            </h5>
+            <p class="card-text">Tangy and spicy coastal fish curry served with rice.</p>
+            <p class="fw-bold">INR Rs 280</p>
+            <a href="/components/order.html" class="btn btn-primary w-100">Order</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card h-100">
+          <img src="/assets/images/ms5.jpg" class="card-img-top" alt="Medu Vada">
+          <div class="card-body">
+            <h5 class="card-title">Medu Vada 
+              <span class="badge bg-success">Veg</span>
+            </h5>
+            <p class="card-text">Crispy lentil doughnuts served with coconut chutney.</p>
+            <p class="fw-bold">INR Rs 90</p>
+            <a href="/components/order.html" class="btn btn-primary w-100">Order</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div> 
+</div> 
+
+
+ 
+<div class="container py-5 border rounded bg-warning-subtle mb-5">
+
+  <h2 class="text-center mb-4 fw-bold text-uppercase text-primary display-5 fst-italic">Western Food Menu</h2>
+
+
+  <div class="row row-cols-1 row-cols-md-4 g-4">
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://media.istockphoto.com/id/1414575281/photo/a-delicious-and-tasty-italian-pizza-margherita-with-tomatoes-and-buffalo-mozzarella.webp?a=1&b=1&s=612x612&w=0&k=20&c=qO_TA5oZTY4d1e14l6noMYmAB26sSoE8L0m_VYl2bcU=" class="card-img-top" alt="Pizza">
+        <div class="card-body text-center">
+          <h5 class="card-title">Cheese Pizza</h5>
+          <p class="card-text">₹ 299</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://media.istockphoto.com/id/928803394/photo/appetizing-cheeseburger-on-wooden-table.webp?a=1&b=1&s=612x612&w=0&k=20&c=BIr3slEdHkchc1tMpDp20na3US4lPXfsZMcQWGx7GvU=" class="card-img-top" alt="Burger">
+        <div class="card-body text-center">
+          <h5 class="card-title">Classic Burger</h5>
+          <p class="card-text">₹ 199</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1739986908527-cef1d0d303c9?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Q3JlYW15JTIwUGFzdGF8ZW58MHx8MHx8fDA%3D" class="card-img-top" alt="Pasta">
+        <div class="card-body text-center">
+          <h5 class="card-title">Creamy Pasta</h5>
+          <p class="card-text">₹ 249</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1712746784291-e29d5d2694d4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Q2x1YiUyMFNhbmR3aWNofGVufDB8fDB8fHww" class="card-img-top" alt="Sandwich">
+        <div class="card-body text-center">
+          <h5 class="card-title">Club Sandwich</h5>
+          <p class="card-text">₹ 149</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1657143375273-75371e23f7f0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8R3JpbGxlZCUyMFN0ZWFrfGVufDB8fDB8fHww" class="card-img-top" alt="Steak">
+        <div class="card-body text-center">
+          <h5 class="card-title">Grilled Steak</h5>
+          <p class="card-text">₹ 499</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://plus.unsplash.com/premium_photo-1683121324545-196a903297f4?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fEZyZW5jaCUyMEZyaWV8ZW58MHx8MHx8fDA%3D" class="card-img-top" alt="French Fries">
+        <div class="card-body text-center">
+          <h5 class="card-title">French Frie</h5>
+          <p class="card-text">₹ 99</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fENhZXNhciUyMFNhbGFkfGVufDB8fDB8fHww" class="card-img-top" alt="Salad">
+        <div class="card-body text-center">
+          <h5 class="card-title">Caesar Salad</h5>
+          <p class="card-text">₹ 179</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col">
+      <div class="card h-100">
+        <img src="https://plus.unsplash.com/premium_photo-1679231520631-fe247bce256f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8TWV4aWNhbiUyMFRhY29zfGVufDB8fDB8fHww" class="card-img-top" alt="Tacos">
+        <div class="card-body text-center">
+          <h5 class="card-title">Mexican Tacos</h5>
+          <p class="card-text">₹ 229</p>
+          <a href="/components/order.html" class="btn btn-primary">Order</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<footer class="bg-dark text-warning text-center pt-5 pb-3">
+  <div class="container text-center text-md-start">
+   
+    <div class="mb-4">
+      <h2 class="fw-bold display-6 text-center">🍴 SpiceHub Restaurant</h2>
+      <p class="text-warning fw-semibold text-center">Serving Happiness & Taste Since 1995</p>
+    </div>
+
+    
+    <div class="d-flex justify-content-center  mb-3 flex-wrap gap-3 text-center">
+      <a href="/index.html" class="text-light text-decoration-none text-center">Home</a>
+      <a href="/components/menu.html" class="text-light text-decoration-none text-center">Menu</a>
+      <a href="/components/contact.html" class="text-light text-decoration-none text-center">Contact</a>
+      <a href="/components/reservation.html" class="text-light text-decoration-none text-center">Reservation</a>
+    </div>
+
+    <div>
+      <p class="text-secondary mb-0 text-center">© 2025 SpiceHub Restaurant. All Rights Reserved.</p>
+    </div>
+
+  </div>
+</footer>
+
+
+
+</body>
+</html>
